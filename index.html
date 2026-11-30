@@ -1900,11 +1900,11 @@ footer{background:#0B1430;color:#8B9BC4;padding:3.6rem 0 2rem}
       <div class="df-actions">
         <button type="submit" class="btn btn-gold" data-en="Open the prepared email">Otvori pripremljeni mejl</button>
         <button type="button" class="btn df-copy" id="dfCopy" data-en="Copy the request">Kopiraj upit</button>
-        <span class="df-hint" data-en="The email opens filled in — nothing is sent until you press Send. No email app? Copy the request and send it to rythmos360view@outlook.com.">Mejl se otvara popunjen — ništa se ne šalje dok ne kliknete Pošalji. Nemate mejl program? Kopirajte upit i pošaljite ga na rythmos360view@outlook.com.</span>
+        <span class="df-hint" data-en="The email opens filled in — nothing is sent until you press Send. No email app? Copy the request and send it to office@omniprods.com.">Mejl se otvara popunjen — ništa se ne šalje dok ne kliknete Pošalji. Nemate mejl program? Kopirajte upit i pošaljite ga na office@omniprods.com.</span>
       </div>
       <div class="df-done" id="dfDone" hidden tabindex="-1"></div>
     </form>
-    <span class="mono-mail">rythmos360view@outlook.com · <a href="https://rythmos.rs">rythmos.rs</a> · <a href="https://www.instagram.com/rythmos.tech/" target="_blank" rel="noopener">@rythmos.tech</a> · <span data-en="Belgrade">Beograd</span></span>
+    <span class="mono-mail">office@omniprods.com · <a href="tel:+381642666380">064 / 2 666 380</a> · <a href="https://rythmos.rs">rythmos.rs</a> · <a href="https://www.instagram.com/rythmos.tech/" target="_blank" rel="noopener">@rythmos.tech</a> · <span data-en="Belgrade">Beograd</span></span>
   </div>
 </section>
 
@@ -1933,7 +1933,8 @@ footer{background:#0B1430;color:#8B9BC4;padding:3.6rem 0 2rem}
       </div>
       <div class="foot-col">
         <h4 data-en="Contact">Kontakt</h4>
-        <a href="mailto:rythmos360view@outlook.com">rythmos360view@outlook.com</a>
+        <a href="mailto:office@omniprods.com">office@omniprods.com</a>
+        <a href="tel:+381642666380">064 / 2 666 380</a>
         <a href="#kontakt" data-en="Book a demo">Zakaži demo</a>
         <a href="https://rythmos.rs">rythmos.rs</a>
         <a href="https://www.instagram.com/rythmos.tech/" target="_blank" rel="noopener">Instagram · @rythmos.tech</a>
@@ -2458,7 +2459,7 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     });
     const req = ['dfName', 'dfOrg', 'dfContact'];
     req.forEach(id => $(id).addEventListener('input', () => { if($(id).value.trim()) $(id).removeAttribute('aria-invalid'); }));
-    const TO = 'rythmos360view@outlook.com';
+    const TO = 'office@omniprods.com';
     function buildRequest(){
       const missing = req.filter(id => !$(id).value.trim());
       req.forEach(id => missing.includes(id) ? $(id).setAttribute('aria-invalid', 'true') : $(id).removeAttribute('aria-invalid'));
