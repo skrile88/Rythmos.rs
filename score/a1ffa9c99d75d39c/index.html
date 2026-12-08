@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="sr"><head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rythmos Score — БЕКОС ДОО БЕОГРАД</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F1B3A;--navy-2:#16244C;--navy-3:#1D2E5E;--royal:#1E4595;--gold:#B08A3E;--gold-l:#D9C08A;
+--cream:#FAFAF7;--paper:#FFFFFF;--line:#E4E4DC;--ink:#101828;--ink-2:#40507A;--ink-3:#7484AB;
+--g:#1D7A4F;--y:#C69C4C;--r:#B4322C;--n:#9FACCE;
+--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 2rem}
+header.top{background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:.7rem;font-family:var(--serif);font-size:1.45rem;font-weight:500}
+.logo i{font-style:italic;color:var(--gold)}
+.mark{width:34px;height:34px;display:block}
+.nav-r{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l)}
+.hero{background:var(--navy);color:#fff;padding:3.2rem 0 4.2rem}
+.eyebrow{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:.6rem}
+.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,3.1rem);line-height:1.1;margin:.9rem 0 1rem;letter-spacing:-.01em}
+.hero h1 em{color:var(--gold);font-style:italic}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem 2rem;color:#AFBBD9;font-size:.92rem}
+.meta b{color:#fff;font-weight:500}
+.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:end}
+.score-box{background:var(--navy-2);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:1.6rem 1.8rem;display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:center}
+.rating{width:108px;height:108px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:2.3rem;font-weight:500;color:#fff;background:#B08A3E;box-shadow:0 0 0 6px rgba(255,255,255,.06)}
+.score-l{font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:#93A2C9}
+.score-v{font-family:var(--serif);font-size:2.6rem;line-height:1;margin:.25rem 0}
+.score-v small{font-size:1rem;color:#93A2C9}
+.risk{font-size:1rem;color:var(--gold-l)}
+main{margin-top:-2.2rem;padding-bottom:4rem}
+.grid2{display:grid;grid-template-columns:2fr 1fr;gap:1.4rem;margin-bottom:1.4rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:1.6rem 1.8rem}
+.card h2{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin:.5rem 0 1.1rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--navy)}
+.stat{padding:1rem .9rem 1rem 0;border-bottom:1px solid var(--line)}
+.stat-l{font-size:.78rem;color:var(--ink-3)}
+.stat-v{font-family:var(--serif);font-size:1.45rem;margin:.15rem 0}
+.stat-p{font-family:var(--mono);font-size:.68rem;color:var(--ink-3)}
+.unit{font-family:var(--mono);font-size:.68rem;color:var(--ink-3);margin-top:.7rem}
+.nbs-head{font-family:var(--serif);font-size:1.45rem;display:flex;align-items:center;gap:.6rem;margin:.6rem 0 1rem}
+.nbs-r{border-top:3px solid var(--r)}.nbs-y{border-top:3px solid var(--y)}.nbs-g{border-top:3px solid var(--g)}.nbs-n{border-top:3px solid var(--n)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1rem;font-size:.9rem}
+.kv dt{color:var(--ink-3)}.kv dd{text-align:right;font-weight:500}
+.mini{width:100%;margin-top:1rem;border-collapse:collapse;font-size:.82rem}
+.mini th{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);text-align:left;border-bottom:1px solid var(--line);padding:.35rem 0}
+.mini td{padding:.35rem 0;border-bottom:1px solid var(--line)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;flex-shrink:0}
+.dot.g{background:var(--g)}.dot.y{background:var(--y)}.dot.r{background:var(--r)}.dot.n{background:var(--n)}
+.summary{display:flex;gap:1.6rem;font-size:.9rem;color:var(--ink-2);margin-bottom:1rem;flex-wrap:wrap}
+.summary span{display:flex;align-items:center;gap:.45rem}
+table.rt{width:100%;border-collapse:collapse}
+.rt th{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);text-align:left;padding:.7rem .6rem;border-bottom:2px solid var(--navy)}
+.rt td{padding:.8rem .6rem;border-bottom:1px solid var(--line);vertical-align:top;font-size:.9rem}
+.rt tr.grp td{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);padding-top:1.4rem;border-bottom:1px solid var(--line)}
+.rname{font-weight:600}
+.formula{font-family:var(--mono);font-size:.7rem;color:var(--ink-3);margin-top:.15rem}
+.note{font-size:.76rem;color:var(--y);margin-top:.25rem}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.val{font-family:var(--serif);font-size:1.08rem}
+.zone{display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;padding:.22rem .65rem;border-radius:999px;white-space:nowrap}
+.z-g{background:#E3F2EA;color:var(--g)}.z-y{background:#FBF3E2;color:#8A6A29}.z-r{background:#FBE6E4;color:var(--r)}.z-n{background:#EEF1F8;color:var(--ink-3)}
+.thr{font-size:.78rem;color:var(--ink-2)}
+.sig{font-size:.8rem;color:var(--ink-2)}
+.alert{border-left:3px solid var(--gold);background:#FBF7EE;padding:.9rem 1.2rem;border-radius:3px;font-size:.88rem;margin-bottom:1.4rem}
+.alert ul{margin-left:1.1rem}
+.method{font-size:.86rem;color:var(--ink-2)}
+.method p+p{margin-top:.6rem}
+.scale{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;margin-top:1rem}
+.scale div{font-family:var(--mono);font-size:.66rem;text-align:center;padding:.45rem 0;border-radius:3px;background:#EEF1F8;color:var(--ink-2)}
+.scale div.on{background:var(--navy);color:#fff}
+footer{background:var(--navy);color:#93A2C9;font-size:.8rem;padding:1.6rem 0}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media(max-width:900px){.hero-grid,.grid2{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.rt .thr,.rt th:nth-child(4),.rt .sig,.rt th:nth-child(5){display:none}}
+@media print{body{background:#fff}.hero,header.top,footer{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head>
+<body>
+<header class="top"><div class="wrap nav">
+  <div class="logo"><img class="mark" src="data:image/png;base64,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" alt="Rythmós">Rythmós <i>Score</i></div>
+  <div class="nav-r">Corporate Risk &amp; Financial Intelligence</div>
+</div></header>
+
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Izveštaj o finansijskom zdravlju · 2025</div>
+    <h1>БЕКОС ДОО БЕОГРАД</h1>
+    <div class="meta">
+      <span>MB <b>21294748</b></span>
+      <span>PIB <b>110084105</b></span>
+      <span>Delatnost <b>4690</b></span>
+      <span>Period <b>01.01.2025. – 31.12.2025.</b></span>
+      <span>Zaposleni <b>1</b></span>
+      <span>Veličina <b>Mikro</b></span>
+      <span>E&amp;S rizik delatnosti <b>Nizak</b></span>
+    </div>
+    <div class="meta" style="margin-top:.4rem"><span>Београд-Нови Београд, Др Агостина Нета 48 спрат : 7 стан : 74</span></div>
+  </div>
+  <div class="score-box">
+    <div class="rating">BBB</div>
+    <div>
+      <div class="score-l">Rythmos Score</div>
+      <div class="score-v">69,7<small> / 100</small></div>
+      <div class="risk">Rizik: Umeren</div>
+    </div>
+  </div>
+</div></section>
+
+<main><div class="wrap">
+  
+  
+
+  <div class="grid2">
+    <div class="card">
+      <div class="eyebrow">Ključni iznosi</div>
+      <h2>Finansijski profil</h2>
+      <div class="stats"><div class='stat'><div class='stat-l'>Poslovni prihodi</div><div class='stat-v'>77.573</div><div class='stat-p'>preth. 80.129</div></div><div class='stat'><div class='stat-l'>Bruto marža</div><div class='stat-v'>5.425</div><div class='stat-p'>preth. 5.864</div></div><div class='stat'><div class='stat-l'>EBITDA</div><div class='stat-v'>746</div><div class='stat-p'>preth. 1.065</div></div><div class='stat'><div class='stat-l'>Poslovni rezultat</div><div class='stat-v'>681</div><div class='stat-p'>preth. 1.005</div></div><div class='stat'><div class='stat-l'>Neto rezultat</div><div class='stat-v'>123</div><div class='stat-p'>preth. 479</div></div><div class='stat'><div class='stat-l'>Ukupna aktiva</div><div class='stat-v'>27.897</div><div class='stat-p'>preth. 38.507</div></div><div class='stat'><div class='stat-l'>Kapital</div><div class='stat-v'>2.246</div><div class='stat-p'>preth. 2.123</div></div><div class='stat'><div class='stat-l'>Finansijski dug</div><div class='stat-v'>22.888</div><div class='stat-p'>preth. 9.487</div></div></div>
+      <div class="unit">Iznosi u hiljadama RSD · izvor: APR, redovni godišnji finansijski izveštaj</div>
+    </div>
+    
+    <div class="card nbs nbs-g">
+      <div class="eyebrow">NBS · prinudna naplata</div>
+      <div class="nbs-head"><span class="dot g"></span>Bez blokade</div>
+      <dl class="kv">
+        <dt>Iznos blokade</dt><dd>0,00 RSD</dd>
+        <dt>Dana u 5 godina</dt><dd>0</dd>
+        
+        <dt>Datum upita</dt><dd>8.12.2026.</dd>
+      </dl>
+      
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:1.4rem">
+    <div class="eyebrow">Analiza pokazatelja</div>
+    <h2>Racija i zone rizika</h2>
+    <div class="summary">
+      <span><span class="dot g"></span>11 prihvatljivo</span>
+      <span><span class="dot y"></span>4 upozorenje</span>
+      <span><span class="dot r"></span>3 van prihvatljivog</span>
+      <span style="margin-left:auto">Finansijski skor (pre korekcija): <b>69,7</b></span>
+    </div>
+    <table class="rt">
+      <thead><tr><th>Pokazatelj</th><th class="num">Vrednost</th><th>Zona</th><th>Pragovi (zeleno · žuto · crveno)</th><th>Značajnost</th><th class="num">IV</th></tr></thead>
+      <tbody><tr class='grp'><td colspan='6'>Prihodi i profitabilnost</td></tr><tr>
+          <td><div class='rname'>Trend poslovnih prihoda</div><div class='formula'>(AOP 1001 − AOP 1001p) / AOP 1001p</div></td>
+          <td class='num val'>-3,2%</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>rast ili pad &lt; 10% · pad 10–20% · pad &gt; 20%</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,16</td></tr><tr>
+          <td><div class='rname'>EBITDA (%)</div><div class='formula'>(AOP 1025 − AOP 1026 + AOP 1020) / AOP 1001</div></td>
+          <td class='num val'>1,0%</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>≥ 0% · −5% do 0% · &lt; −5%</td>
+          <td class='sig'>slab</td>
+          <td class='num'>0,08</td></tr><tr>
+          <td><div class='rname'>Poslovni dobitak (%)</div><div class='formula'>(AOP 1025 − AOP 1026) / AOP 1001</div></td>
+          <td class='num val'>0,9%</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>≥ 0% · −5% do 0% · &lt; −5%</td>
+          <td class='sig'>slab</td>
+          <td class='num'>0,08</td></tr><tr>
+          <td><div class='rname'>Neto rezultat (%)</div><div class='formula'>(AOP 1055 − AOP 1056) / AOP 1001</div></td>
+          <td class='num val'>0,2%</td>
+          <td><span class='zone z-y'><span class='dot y'></span>Upozorenje</span></td>
+          <td class='thr'>≥ 1% · 0% do 1% · &lt; 0%</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,14</td></tr><tr>
+          <td><div class='rname'>ROA (Neto rezultat / Ukupna pasiva)</div><div class='formula'>(AOP 1055 − AOP 1056) / AOP 0456</div></td>
+          <td class='num val'>0,4%</td>
+          <td><span class='zone z-y'><span class='dot y'></span>Upozorenje</span></td>
+          <td class='thr'>≥ 2% · 0% do 2% · &lt; 0%</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,19</td></tr><tr class='grp'><td colspan='6'>Likvidnost i zaduženost</td></tr><tr>
+          <td><div class='rname'>Racio likvidnosti</div><div class='formula'>AOP 0030 / AOP 0431</div></td>
+          <td class='num val'>1,90</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>&gt; 1,25 · 1,0 do 1,25 · &lt; 1,0</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,28</td></tr><tr>
+          <td><div class='rname'>Racio novčane likvidnosti</div><div class='formula'>AOP 0057 / AOP 0431</div></td>
+          <td class='num val'>16,5%</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>≥ 5% · 1% do 5% · &lt; 1%</td>
+          <td class='sig'>vrlo jak</td>
+          <td class='num'>0,52</td></tr><tr>
+          <td><div class='rname'>Racio kapitala</div><div class='formula'>AOP 0401 / AOP 0456</div></td>
+          <td class='num val'>8,1%</td>
+          <td><span class='zone z-r'><span class='dot r'></span>Van prihvatljivog</span></td>
+          <td class='thr'>&gt; 25% · 10% do 25% · &lt; 10%</td>
+          <td class='sig'>jak</td>
+          <td class='num'>0,45</td></tr><tr>
+          <td><div class='rname'>Gotovina / Ukupna pasiva</div><div class='formula'>AOP 0057 / AOP 0456</div></td>
+          <td class='num val'>8,5%</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>≥ 2% · 1% do 2% · &lt; 1%</td>
+          <td class='sig'>jak</td>
+          <td class='num'>0,35</td></tr><tr>
+          <td><div class='rname'>Racio ukupne zaduženosti</div><div class='formula'>(AOP 0420 + AOP 0433) / AOP 1001</div></td>
+          <td class='num val'>29,5%</td>
+          <td><span class='zone z-y'><span class='dot y'></span>Upozorenje</span></td>
+          <td class='thr'>&lt; 20% · 20% do 40% · &gt; 40%</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,22</td></tr><tr>
+          <td><div class='rname'>Racio kratkoročne zaduženosti</div><div class='formula'>AOP 0433 / AOP 1001</div></td>
+          <td class='num val'>15,1%</td>
+          <td><span class='zone z-y'><span class='dot y'></span>Upozorenje</span></td>
+          <td class='thr'>&lt; 10% · 10% do 30% · &gt; 30%</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,18</td></tr><tr>
+          <td><div class='rname'>Ukupan dug / EBITDA</div><div class='formula'>(AOP 0420 + AOP 0433) / (AOP 1025 − AOP 1026 + AOP 1020)</div></td>
+          <td class='num val'>30,68</td>
+          <td><span class='zone z-r'><span class='dot r'></span>Van prihvatljivog</span></td>
+          <td class='thr'>0 do 6 · 6 do 10 · &gt; 10 ili EBITDA &lt; 0</td>
+          <td class='sig'>slab</td>
+          <td class='num'>0,09</td></tr><tr>
+          <td><div class='rname'>Racio pokrića kamata</div><div class='formula'>(AOP 1025 − AOP 1026) / AOP 1034</div></td>
+          <td class='num val'>1,32</td>
+          <td><span class='zone z-r'><span class='dot r'></span>Van prihvatljivog</span></td>
+          <td class='thr'>&gt; 3 · 2 do 3 · &lt; 2</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,17</td></tr><tr class='grp'><td colspan='6'>Obrt (u danima)</td></tr><tr>
+          <td><div class='rname'>Prosečan period naplate od kupaca</div><div class='formula'>365 / (AOP 1001 / (AOP 0038 / 1,2))</div></td>
+          <td class='num val'>36 d</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>≤ 120 dana · 120 do 180 dana · &gt; 180 dana</td>
+          <td class='sig'>slab</td>
+          <td class='num'>0,05</td></tr><tr>
+          <td><div class='rname'>Prosečan period obrta zaliha</div><div class='formula'>365 / ((AOP 1014 + AOP 1015) / AOP 0031)</div><div class='note'>Informativno — ne ulazi u skor.</div></td>
+          <td class='num val'>70 d</td>
+          <td><span class='zone z-n'><span class='dot n'></span>Bez ocene</span></td>
+          <td class='thr'>zavisi od delatnosti – bez zona</td>
+          <td class='sig'>slab</td>
+          <td class='num'>0,03</td></tr><tr>
+          <td><div class='rname'>Prosečan period obrta dobavljača</div><div class='formula'>365 / ((AOP 1014 + AOP 1015 + AOP 1022) / (AOP 0442 / 1,2))</div></td>
+          <td class='num val'>0 d</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>≤ 90 dana · 90 do 120 dana · &gt; 120 dana</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,26</td></tr><tr>
+          <td><div class='rname'>Gotovinski ciklus</div><div class='formula'>(Obrt zaliha + Naplata od kupaca) − Obrt dobavljača</div></td>
+          <td class='num val'>105 d</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>≥ 0 dana · −30 do 0 dana · &lt; −30 dana</td>
+          <td class='sig'>slab–srednji</td>
+          <td class='num'>0,10</td></tr><tr class='grp'><td colspan='6'>Zarade</td></tr><tr>
+          <td><div class='rname'>Kašnjenje u isplati zarada</div><div class='formula'>365 / (AOP 1016 / AOP 0449)</div></td>
+          <td class='num val'>89 d</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>≤ 90 dana · 90 do 180 dana · &gt; 180 dana</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,10</td></tr><tr>
+          <td><div class='rname'>Prosečna neto zarada po zaposlenom (din)</div><div class='formula'>((AOP 1016 / 12) / Broj zaposlenih) / 1,68</div></td>
+          <td class='num val'>161.558</td>
+          <td><span class='zone z-g'><span class='dot g'></span>Prihvatljivo</span></td>
+          <td class='thr'>≥ 50.000 din · 40.000 do 50.000 din · &lt; 40.000 din</td>
+          <td class='sig'>srednji</td>
+          <td class='num'>0,13</td></tr></tbody>
+    </table>
+  </div>
+
+  
+  <div class="card" style="margin-bottom:1.4rem">
+    <div class="eyebrow">Referentni bankarski model · PD scorecard</div>
+    <h2>Verovatnoća neizmirenja obaveza</h2>
+    <div class="stats" style="grid-template-columns:repeat(4,1fr);margin-bottom:1.2rem">
+      <div class="stat"><div class="stat-l">Finansijski skor</div><div class="stat-v">726</div></div>
+      <div class="stat"><div class="stat-l">Skor trenda</div><div class="stat-v">708</div></div>
+      <div class="stat"><div class="stat-l">PD (12 meseci)</div><div class="stat-v">0,26%</div></div>
+      <div class="stat"><div class="stat-l">Bankarska klasa (1–26)</div><div class="stat-v" style="color:var(--ink)">8</div>
+        <div class="stat-p">prolazi (klasa < 19)</div></div>
+    </div>
+    <table class="rt"><thead><tr><th>Komponenta</th><th class="num">Vrednost</th><th class="num">Bodovi</th></tr></thead><tbody><tr class='grp'><td colspan='3'>Finansijski deo · osnovica 616</td></tr><tr><td class='rname'>Pokriće kamata (EBITDA / kamate)</td><td class='num val'>1,45</td><td class='num' style='color:var(--g);font-weight:600'>+4</td></tr><tr><td class='rname'>Kratkoročne obaveze / prihodi</td><td class='num val'>18,6%</td><td class='num' style='color:var(--g);font-weight:600'>+15</td></tr><tr><td class='rname'>Dobit pre poreza / stalna imovina</td><td class='num val'>33,3%</td><td class='num' style='color:var(--g);font-weight:600'>+29</td></tr><tr><td class='rname'>ROCE (EBIT / kapital + dug. obaveze)</td><td class='num val'>5,1%</td><td class='num' style='color:var(--g);font-weight:600'>+18</td></tr><tr><td class='rname'>Veličina: ln(prihodi u EUR)</td><td class='num val'>13,40</td><td class='num' style='color:var(--g);font-weight:600'>+16</td></tr><tr><td class='rname'>Gotovina / finansijski dug</td><td class='num val'>10,4%</td><td class='num' style='color:var(--g);font-weight:600'>+11</td></tr><tr><td class='rname'>Nekretnine, postrojenja i oprema / gotovina</td><td class='num val'>0,18</td><td class='num' style='color:var(--g);font-weight:600'>+17</td></tr><tr class='grp'><td colspan='3'>Trend u odnosu na prethodnu godinu · osnovica 634</td></tr><tr><td class='rname'>Rast poslovnih prihoda</td><td class='num val'>-3,2%</td><td class='num' style='color:var(--g);font-weight:600'>+12</td></tr><tr><td class='rname'>Promena (neraspoređena dobit / prihodi)</td><td class='num val'>0,09</td><td class='num' style='color:var(--g);font-weight:600'>+11</td></tr><tr><td class='rname'>Promena nekretnina, postrojenja i opreme</td><td class='num val'>-0,5%</td><td class='num' style='color:var(--g);font-weight:600'>+20</td></tr><tr><td class='rname'>Promena (obrtna sredstva / prihodi)</td><td class='num val'>-0,60</td><td class='num' style='color:var(--g);font-weight:600'>+13</td></tr><tr><td class='rname'>Promena (dobit pre poreza / EBITDA)</td><td class='num val'>-0,63</td><td class='num' style='color:var(--g);font-weight:600'>+18</td></tr></tbody></table>
+    
+    <div class="unit">Logistički PD model po bankarskoj metodologiji kreditnog predloga. Prikazuje se radi poređenja i ne menja Rythmos rating.</div>
+  </div>
+
+  
+  <div class="grid2" style="grid-template-columns:1fr 1fr">
+    <div class="card"><div class="eyebrow">Zaduženost</div><h2>Struktura duga</h2><dl class="kv"><dt>Dugoročni krediti, zajmovi, lizing</dt><dd>11.188</dd><dt>Kratkoročni krediti i zajmovi</dt><dd>11.700</dd><dt>Zajmovi od vlasnika i povezanih lica (bilans, AOP 0421–0423, 0434–0435)</dt><dd>0</dd><dt><b>Ukupan finansijski dug</b></dt><dd><b>22.888</b></dd><dt>Neto dug (− gotovina)</dt><dd>20.510</dd><dt>Neto dug / EBITDA</dt><dd>27,49</dd><dt>Neto dug / kapital</dt><dd>9,13</dd><dt>Prosečna kamatna stopa (implicitno)</dt><dd>3,2%</dd></dl></div>
+    <div class="card"><div class="eyebrow">Kapacitet zaduženja</div><h2>Dug u odnosu na EBITDA i prihod</h2><dl class="kv"><dt>Finansijski dug / EBITDA</dt><dd>30,68</dd><dt>Finansijski dug / poslovni prihod</dt><dd>29,5%</dd><dt>Kratkoročni dug / poslovni prihod</dt><dd>15,1%</dd><dt><b>Prostor do 6 × EBITDA</b></dt><dd><b>0</b></dd><dt><b>Prostor do 50% prihoda</b></dt><dd><b>15.898</b></dd><dt>Prostor za kratkoročni dug do 40% prihoda</dt><dd>19.329</dd><dt>Najveći novi plasman (manji od dva gornja)</dt><dd><b style='color:var(--r)'>0</b></dd></dl>
+      <div class="unit">Banka posmatra ostatak duga uvećan za novi plasman (ne mesečne rate): dug / EBITDA ≤ 6, ukupan dug ≤ 50% i kratkoročni ≤ 40% poslovnih prihoda. Stanje iz bilansa; u simulatoru se unosi stanje iz kreditnog biroa.</div></div>
+  </div>
+  <div class="grid2" style="grid-template-columns:1fr 1fr 1fr">
+    <div class="card"><div class="eyebrow">Obrtni kapital</div><h2>Potreba za obrtnim sredstvima</h2><dl class="kv"><dt>Dani naplate od kupaca</dt><dd>35</dd><dt>Dani zaliha</dt><dd>69</dd><dt>Dani plaćanja dobavljačima</dt><dd>0</dd><dt><b>Potreban obrtni kapital</b></dt><dd><b>20.760</b></dd><dt>Postojeći kratkoročni krediti</dt><dd>11.700</dd><dt><b>Prostor za kratkoročni kredit</b></dt><dd><b>9.060</b></dd><dt>Neto obrtni fond (obrtna imovina − kratk. obaveze)</dt><dd>13.006</dd></dl>
+      <div class="unit">bankarska formula: (dani kupaca + dani zaliha − dani dobavljača) × nabavka / 360; iznosi bez PDV-a gde je primenljivo.</div></div>
+    <div class="card"><div class="eyebrow">Indikativni bankarski limit</div><h2>Koliko bi banka odobrila</h2>
+      <div class="stat" style="border-top:2px solid var(--navy)"><div class='stat-v' style='color:var(--r)'>Ne ispunjava uslove</div><div class='stat-p'>pokriće kamata (EBIT / kamate) &lt; 2</div></div>
+      <table class="mini"><thead><tr><th>Ograničenje</th><th class="num">EUR</th></tr></thead><tbody><tr><td>25% prihoda</td><td class='num'>165.471</td></tr><tr><td>tabela (nizak rizik)</td><td class='num'>200.000</td></tr><tr><td>20% prihoda + 5 × EBITDA + 10% kratk. duga</td><td class='num'>174.186</td></tr><tr><td>najviše</td><td class='num'>300.000</td></tr><tr><td>50% prihoda − postojeći dug</td><td class='num'>135.653</td></tr></tbody></table>
+      <div class="unit">Po metodologiji iz bankarskog predloga (ubrzani proces, mala preduzeća): kratkoročni deo do 132.377 EUR, dugoročni do 41.809 EUR. Kurs 117,20.</div></div>
+    <div class="card"><div class="eyebrow">Novčani tok</div><h2>Gotovina iz poslovanja</h2><dl class="kv"><dt>EBIT</dt><dd>681</dd><dt>+ amortizacija</dt><dd>65</dd><dt>− porez</dt><dd>23</dd><dt>= Tok pre promene obrtnog kapitala</dt><dd>723</dd><dt>± kupci, zalihe, dobavljači</dt><dd>-18.229</dd><dt>± ostala obrtna sredstva i obaveze</dt><dd>5.915</dd><dt><b>Novčani tok iz poslovanja</b></dt><dd><b>-11.591</b></dd><dt>− investicije (capex)</dt><dd>-63</dd><dt>± ostala ulaganja, vanredne stavke</dt><dd>-19</dd><dt>± uplate/isplate vlasnicima (dividende, dokapitalizacija)</dt><dd>0</dd><dt><b>Slobodni novčani tok</b></dt><dd><b style='color:var(--r)'>-11.673</b></dd><dt>Tok raspoloživ za servis duga</dt><dd>1.728</dd><dt>Servis duga (otplate + finansijski rashodi)</dt><dd>516</dd><dt><b>DSCR (istorijski)</b></dt><dd><b style='color:var(--g)'>3,35</b></dd><dt>Promena finansijskog duga</dt><dd>13.401</dd></dl></div>
+  </div>
+  <div class="card" style="margin-bottom:1.4rem"><div class="eyebrow">Kvalitet bilansa</div><h2>Knjigovodstvene nelogičnosti i prilike</h2>
+      <table class="rt"><thead><tr><th>Stavka</th><th>Vrsta</th><th>Efekat ako se ispravi</th></tr></thead><tbody><tr><td colspan='3' style='color:var(--ink-3)'>Nisu pronađene stavke za ispravku ili reklasifikaciju.</td></tr></tbody></table>
+      <div class="unit">Efekat je izračunat ponovnim obračunom svih racija i skora na ispravljenom bilansu. Ispravke sprovodi računovođa u skladu sa propisima.</div></div>
+
+  
+<style>
+.sim-step{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:1.2rem 0 .6rem}
+.sim-form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-bottom:.6rem}
+.sim-form label{display:flex;flex-direction:column;justify-content:flex-end;gap:.35rem;font-size:.78rem;color:var(--ink-3)}
+.sim-form input,.sim-form select{width:100%;min-width:0;font-family:var(--sans);font-size:1rem;padding:.6rem .7rem;border:1px solid var(--line);border-radius:3px;background:var(--cream);color:var(--ink)}
+.sim-form input:focus,.sim-form select:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.sim-form .hint{font-size:.7rem;color:var(--ink-3)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);background:var(--navy);color:#fff;border-radius:6px;margin:1.2rem 0}
+.kpis>div{padding:1.1rem 1.2rem;border-right:1px solid rgba(255,255,255,.1)}
+.kpis>div:last-child{border-right:0}
+.kpis .lbl{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:#93A2C9}
+.kpis .big{font-family:var(--serif);font-size:1.65rem;line-height:1.15;margin-top:.25rem}
+.kpis .big small{font-size:.85rem;color:#93A2C9}
+.kpis .sub{font-size:.74rem;color:#AFBBD9;margin-top:.2rem}
+.verd-g{color:#7FD1A4}.verd-y{color:var(--gold-l)}.verd-r{color:#F09A93}
+.need{font-size:.82rem;color:var(--ink-2)}
+.need b{color:var(--ink)}
+.ok{color:var(--g);font-size:.82rem}
+.sim-warn{font-size:.82rem;color:#8A6A29;margin:.2rem 0 0}
+.limits{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:.6rem}
+.limits>div{border:1px solid var(--line);border-radius:4px;padding:.8rem .9rem}
+.limits>div.bind{border-color:var(--gold);background:#FBF7EE}
+.limits .l{font-size:.74rem;color:var(--ink-3)}
+.limits .v{font-family:var(--serif);font-size:1.2rem;margin-top:.2rem}
+tr.sel td{background:#FBF7EE}
+@media(max-width:900px){.sim-form{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:1fr 1fr}.limits{grid-template-columns:1fr 1fr}}
+</style>
+<div class="card" style="margin-bottom:1.4rem" id="sim">
+  <div class="eyebrow">Potrebe klijenta · simulacija</div>
+  <h2>Zaduženje, potreba i rok</h2>
+  <div class="sim-step">1 · Postojeći dug — ostatak duga (kreditni biro ili bilans)</div>
+  <div class="sim-form">
+    <label>Dospeva u narednih 12 meseci (hilj. RSD)<input id="s_dst" type="number" min="0" step="100" value="11700"><span class="hint">iz bilansa: kratkoročni krediti 11700</span></label>
+    <label>Dospeva posle 12 meseci (hilj. RSD)<input id="s_dlt" type="number" min="0" step="100" value="11188"><span class="hint">iz bilansa: dugoročni krediti i lizing 11188</span></label>
+    <label>Neiskorišćeni deo revolving / overdraft linija (hilj. RSD)<input id="s_dne" type="number" min="0" step="100" value="0"><span class="hint">banka ga računa kao iskorišćen (kratkoročni)</span></label>
+    <label>Postojeća izloženost u banci kojoj se aplicira (hilj. RSD)<input id="s_dbk" type="number" min="0" step="100" value="0"><span class="hint">za prag od 200.000 EUR i limit od 300.000 EUR</span></label>
+  </div>
+  <div class="sim-step">2 · Šta je potrebno</div>
+  <div class="sim-form">
+    <label>Namena<select id="s_vrsta"><option value="i">Investicija (oprema, objekat)</option><option value="o">Obrtna sredstva</option></select></label>
+    <label>Iznos (hilj. RSD)<input id="s_iznos" type="number" min="0" step="1000" value="16000"></label>
+    <label>Sopstveno učešće (%)<input id="s_uc" type="number" min="0" max="100" step="5" value="20"></label>
+    <label>Očekivani rast prihoda (%)<input id="s_g" type="number" step="1" value="0"></label>
+  </div>
+  <div class="sim-step">3 · Uslovi kredita</div>
+  <div class="sim-form">
+    <label>Rok otplate (meseci)<input id="s_n" type="number" min="1" step="6" value="60"></label>
+    <label>Kamatna stopa (% godišnje)<input id="s_st" type="number" min="0" step="0.25" value="4"></label>
+    <label>Amortizacija investicije (godina)<input id="s_rok" type="number" min="1" step="1" value="10"></label>
+    <label>Grejs period (meseci)<input id="s_gr" type="number" min="0" step="1" value="0"><span class="hint">rok ≤ 12 meseci = kratkoročni plasman</span></label>
+  </div>
+  <div class="sim-warn" id="s_warn"></div>
+  <div class="kpis">
+    <div><div class="lbl">Ukupan dug posle plasmana</div><div class="big" id="k_dug"></div><div class="sub" id="k_dug_s"></div></div>
+    <div><div class="lbl">Dug / EBITDA</div><div class="big" id="k_de"></div><div class="sub">prag 6</div></div>
+    <div><div class="lbl">Dug / prihod</div><div class="big" id="k_dp"></div><div class="sub" id="k_dp_s"></div></div>
+    <div><div class="lbl">Bankarski limit</div><div class="big" id="k_lim"></div><div class="sub" id="k_lim_s"></div></div>
+    <div><div class="lbl">Ocena</div><div class="big" id="k_v"></div><div class="sub" id="k_v_s"></div></div>
+  </div>
+  <div style="font-size:.86rem;color:var(--ink-2);margin:-.4rem 0 .4rem" id="k_info"></div>
+  <div class="sim-step">Kriterijumi banke (posle novog plasmana)</div>
+  <table class="rt">
+    <thead><tr><th>Kriterijum</th><th class="num">Vrednost</th><th>Prag</th><th>Status</th><th>Napomena</th></tr></thead>
+    <tbody id="s_test"></tbody>
+  </table>
+  <div class="sim-step">Najveći novi plasman po kriterijumu (hilj. RSD)</div>
+  <div class="limits" id="s_lim"></div>
+  <div class="sim-step">Ciljani pokazatelji posle zaduženja</div>
+  <table class="rt">
+    <thead><tr><th>Pokazatelj</th><th class="num">Danas</th><th class="num">Posle</th><th>Zona</th><th>Cilj (zeleno)</th><th>Šta je potrebno</th></tr></thead>
+    <tbody id="s_rows"></tbody>
+  </table>
+  <div class="unit">Ocena: eliminacioni kriterijum ili 3+ odstupanja = ne može; 1–2 odstupanja ili iznos iznad limita ubrzanog procesa = granično (odluka uz odobrenje); sve ispunjeno = može. Kriterijumi i limit po bankarskoj metodologiji: ukupan dug = ostatak duga + neiskorišćene linije + novi plasman; kratkoročni dug = ono što dospeva u 12 meseci + linije + plasman sa rokom ≤ 12 meseci; EBITDA i prihod iz poslednjeg bilansa. Rata (anuitet) je informativna. Pro forma za Rythmos rating: kredit ulazi u dug (do 12 meseci kao kratkoročni), kamata prve godine u rashode kamata, amortizacija investicije u troškove, obrtna sredstva u zalihe; EBITDA marža ostaje ista; porez 15%. Iznosi u hiljadama RSD.</div>
+</div>
+<script>
+(function(){
+const D={"A": {"0001": 0.0, "0002": 438.0, "0003": 0.0, "0009": 438.0, "0017": 0.0, "0018": 0.0, "0028": 0.0, "0029": 0.0, "0030": 27459.0, "0031": 13775.0, "0037": 0.0, "0038": 9073.0, "0044": 1916.0, "0048": 0.0, "0057": 2378.0, "0058": 317.0, "0059": 27897.0, "0060": 0.0, "0401": 2246.0, "0402": 10.0, "0403": 0.0, "0404": 0.0, "0405": 0.0, "0406": 0.0, "0407": 0.0, "0408": 2236.0, "0411": 0.0, "0412": 0.0, "0415": 11188.0, "0416": 0.0, "0420": 11188.0, "0428": 0.0, "0429": 10.0, "0430": 0.0, "0431": 14453.0, "0432": 0.0, "0433": 11700.0, "0441": 1900.0, "0442": 56.0, "0449": 797.0, "0453": 0.0, "0454": 0.0, "0455": 0.0, "0456": 27897.0, "0457": 0.0, "1001": 77573.0, "1002": 77573.0, "1005": 0.0, "1008": 0.0, "1009": 0.0, "1010": 0.0, "1011": 0.0, "1012": 0.0, "1013": 76892.0, "1014": 72148.0, "1015": 0.0, "1016": 3257.0, "1020": 65.0, "1021": 0.0, "1022": 986.0, "1023": 0.0, "1024": 436.0, "1025": 681.0, "1026": 0.0, "1027": 0.0, "1028": 0.0, "1029": 0.0, "1030": 0.0, "1031": 0.0, "1032": 516.0, "1033": 0.0, "1034": 516.0, "1035": 0.0, "1036": 0.0, "1037": 0.0, "1038": 516.0, "1039": 0.0, "1040": 0.0, "1041": 0.0, "1042": 19.0, "1043": 77573.0, "1044": 77427.0, "1045": 146.0, "1046": 0.0, "1047": 0.0, "1048": 0.0, "1049": 146.0, "1050": 0.0, "1051": 23.0, "1052": 0.0, "1053": 0.0, "1054": 0.0, "1055": 123.0, "1056": 0.0}, "Ap": {"0001": 0.0, "0002": 440.0, "0003": 0.0, "0009": 440.0, "0017": 0.0, "0018": 0.0, "0028": 0.0, "0029": 0.0, "0030": 38067.0, "0031": 2633.0, "0037": 0.0, "0038": 28799.0, "0044": 969.0, "0048": 4500.0, "0057": 1166.0, "0058": 0.0, "0059": 38507.0, "0060": 0.0, "0401": 2123.0, "0402": 10.0, "0403": 0.0, "0404": 0.0, "0405": 0.0, "0406": 0.0, "0407": 0.0, "0408": 2113.0, "0411": 0.0, "0412": 0.0, "0415": 4387.0, "0416": 0.0, "0420": 4387.0, "0428": 0.0, "0429": 10.0, "0430": 0.0, "0431": 31987.0, "0432": 0.0, "0433": 5100.0, "0441": 0.0, "0442": 26869.0, "0449": 18.0, "0453": 0.0, "0454": 0.0, "0455": 0.0, "0456": 38507.0, "0457": 0.0, "1001": 80129.0, "1002": 79122.0, "1005": 1007.0, "1008": 0.0, "1009": 0.0, "1010": 0.0, "1011": 0.0, "1012": 0.0, "1013": 79124.0, "1014": 74231.0, "1015": 34.0, "1016": 4028.0, "1020": 60.0, "1021": 0.0, "1022": 496.0, "1023": 0.0, "1024": 275.0, "1025": 1005.0, "1026": 0.0, "1027": 2.0, "1028": 0.0, "1029": 2.0, "1030": 0.0, "1031": 0.0, "1032": 449.0, "1033": 0.0, "1034": 449.0, "1035": 0.0, "1036": 0.0, "1037": 0.0, "1038": 447.0, "1039": 0.0, "1040": 0.0, "1041": 7.0, "1042": 0.0, "1043": 80138.0, "1044": 79573.0, "1045": 565.0, "1046": 0.0, "1047": 0.0, "1048": 0.0, "1049": 565.0, "1050": 0.0, "1051": 86.0, "1052": 0.0, "1053": 0.0, "1054": 0.0, "1055": 479.0, "1056": 0.0}, "zap": 1, "iv": {"Trend poslovnih prihoda": 0.16, "EBITDA (%)": 0.08, "Poslovni dobitak (%)": 0.08, "Neto rezultat (%)": 0.14, "ROA (Neto rezultat / Ukupna pasiva)": 0.19, "Racio likvidnosti": 0.28, "Racio novčane likvidnosti": 0.52, "Racio kapitala": 0.45, "Gotovina / Ukupna pasiva": 0.35, "Racio ukupne zaduženosti": 0.22, "Racio kratkoročne zaduženosti": 0.18, "Ukupan dug / EBITDA": 0.09, "Racio pokrića kamata": 0.17, "Prosečan period naplate od kupaca": 0.05, "Prosečan period obrta zaliha": 0.03, "Prosečan period obrta dobavljača": 0.26, "Gotovinski ciklus": 0.1, "Kašnjenje u isplati zarada": 0.1, "Prosečna neto zarada po zaposlenom (din)": 0.13}, "capNBS": null, "ko": {"gubitak_iznad_kapitala_max_skor": 39, "ebitda_negativna_max_skor": 49, "neto_gubitak_max_skor": 59}, "D": false, "skala": [[90, "AAA"], [80, "AA"], [70, "A"], [60, "BBB"], [50, "BB"], [40, "B"], [25, "CCC"], [10, "CC"], [0, "C"]], "dscr": 1.2, "kurs": 117.2, "tab": [[0, 50000, 30000], [20000000.0, 150000, 75000], [60000000.0, 200000, 100000], [120000000.0, 350000, 150000]], "ko_nbs": 49, "nbsTxt": "bez blokade", "klasa": 8, "knock": false, "nof": {"prostor": 9060.406391399069}};
+const DZ=1000;
+const dv=(a,b)=>b===0?DZ:a/b;
+const g=(A,k)=>A[k]||0;
+function calc(A,Ap,zap){
+  const R=[];const add=(n,v,z,f)=>R.push({n,v,z,f});
+  const ebitda=g(A,'1025')-g(A,'1026')+g(A,'1020'), pr=g(A,'1025')-g(A,'1026'), neto=g(A,'1055')-g(A,'1056'), dug=g(A,'0420')+g(A,'0433');
+  if(!Ap||!Ap['1001']) add('Trend poslovnih prihoda',null,null,'%');
+  else{const t=(g(A,'1001')-Ap['1001'])/Ap['1001'];add('Trend poslovnih prihoda',t,t>-0.1?'g':(t>=-0.2?'y':'r'),'%');}
+  let v=dv(ebitda,g(A,'1001'));add('EBITDA (%)',v,v>=0?'g':(v>=-0.05?'y':'r'),'%');
+  v=dv(pr,g(A,'1001'));add('Poslovni dobitak (%)',v,v>=0?'g':(v>=-0.05?'y':'r'),'%');
+  v=dv(neto,g(A,'1001'));add('Neto rezultat (%)',v,v>=0.01?'g':(v>=0?'y':'r'),'%');
+  v=dv(neto,g(A,'0456'));add('ROA (Neto rezultat / Ukupna pasiva)',v,v>=0.02?'g':(v>=0?'y':'r'),'%');
+  v=dv(g(A,'0030'),g(A,'0431'));add('Racio likvidnosti',v,v>1.25?'g':(v>=1?'y':'r'),'x');
+  v=dv(g(A,'0057'),g(A,'0431'));add('Racio novčane likvidnosti',v,v>=0.05?'g':(v>=0.01?'y':'r'),'%');
+  v=dv(g(A,'0401'),g(A,'0456'));add('Racio kapitala',v,v>0.25?'g':(v>=0.1?'y':'r'),'%');
+  v=dv(g(A,'0057'),g(A,'0456'));add('Gotovina / Ukupna pasiva',v,v>=0.02?'g':(v>=0.01?'y':'r'),'%');
+  v=dv(dug,g(A,'1001'));add('Racio ukupne zaduženosti',v,v<0.2?'g':(v<=0.4?'y':'r'),'%');
+  v=dv(g(A,'0433'),g(A,'1001'));add('Racio kratkoročne zaduženosti',v,v<0.1?'g':(v<=0.3?'y':'r'),'%');
+  v=dv(dug,ebitda);add('Ukupan dug / EBITDA',v,ebitda<0?'r':(v<=6?'g':(v<=10?'y':'r')),'x');
+  v=dv(pr,g(A,'1034'));add('Racio pokrića kamata',v,v>3?'g':(v>=2?'y':'r'),'x');
+  const nap=g(A,'0038')===0?0:365/dv(g(A,'1001'),g(A,'0038')/1.2);add('Prosečan period naplate od kupaca',nap,nap<=120?'g':(nap<=180?'y':'r'),'d');
+  const zal=g(A,'0031')===0?0:365/dv(g(A,'1014')+g(A,'1015'),g(A,'0031'));add('Prosečan period obrta zaliha',zal,null,'d');
+  const dob=g(A,'0442')===0?0:365/dv(g(A,'1014')+g(A,'1015')+g(A,'1022'),g(A,'0442')/1.2);add('Prosečan period obrta dobavljača',dob,dob<=90?'g':(dob<=120?'y':'r'),'d');
+  const c=zal+nap-dob;add('Gotovinski ciklus',c,c>=0?'g':(c>=-30?'y':'r'),'d');
+  const ks=g(A,'0449')===0?0:365/dv(g(A,'1016'),g(A,'0449'));add('Kašnjenje u isplati zarada',ks,ks<=90?'g':(ks<=180?'y':'r'),'d');
+  if(zap==null) add('Prosečna neto zarada po zaposlenom (din)',null,null,'din');
+  else{const zr=zap?dv(g(A,'1016')*1000/12,zap)/1.68:DZ;add('Prosečna neto zarada po zaposlenom (din)',zr,zr>=50000?'g':(zr>=40000?'y':'r'),'din');}
+  return R;
+}
+function score(R,A){
+  const ZV={g:1,y:0.5,r:0};let s=0,w=0;
+  R.forEach(r=>{const iv=D.iv[r.n]||0;if(r.z&&iv){s+=ZV[r.z]*iv;w+=iv;}});
+  if(!w) return {s:null,r:'NR'};
+  let sc=Math.round(1000*s/w)/10;
+  if(D.D) return {s:sc,r:'D'};
+  if(D.capNBS!=null) sc=Math.min(sc,D.capNBS);
+  if(g(A,'0455')>0) sc=Math.min(sc,D.ko.gubitak_iznad_kapitala_max_skor);
+  if(g(A,'1025')-g(A,'1026')+g(A,'1020')<0) sc=Math.min(sc,D.ko.ebitda_negativna_max_skor);
+  if(g(A,'1056')>0) sc=Math.min(sc,D.ko.neto_gubitak_max_skor);
+  let r='C';for(const [p,rt] of D.skala){if(sc>=p){r=rt;break;}}
+  return {s:sc,r};
+}
+const nf=(v,d)=>v.toLocaleString('de-DE',{minimumFractionDigits:d,maximumFractionDigits:d});
+const fm=(v,f)=>v==null?'—':f==='%'?nf(v*100,1)+'%':f==='x'?nf(v,2):f==='d'?nf(v,0)+' d':nf(v,0);
+const ZT={g:'Prihvatljivo',y:'Upozorenje',r:'Van prihvatljivog'};
+const zone=z=>z?`<span class="zone z-${z}"><span class="dot ${z}"></span>${ZT[z]}</span>`:'<span class="zone z-n"><span class="dot n"></span>Bez ocene</span>';
+const pmt=(P,r,n)=>n<=0?P:(r===0?P/n:P*r/(1-Math.pow(1+r,-n)));
+const pv=(M,r,n)=>M<=0||n<=0?0:(r===0?M*n:M*(1-Math.pow(1+r,-n))/r);
+const ebd=A=>g(A,'1025')-g(A,'1026')+g(A,'1020');
+function proforma(p){
+  const A=Object.assign({},D.A);
+  const iznos=p.iznos, kredit=iznos*(1-p.uc), vl=iznos*p.uc;
+  const cash=Math.min(vl,Math.max(g(A,'0057'),0)), dokap=vl-cash;
+  A['0057']=g(A,'0057')-cash; A['0030']=g(A,'0030')-cash;
+  A['0401']=g(A,'0401')+dokap; A['0456']=g(A,'0456')+iznos-cash; A['0059']=A['0456'];
+  if(p.vrsta==='o'){A['0030']=g(A,'0030')+iznos; A['0031']=g(A,'0031')+iznos;}
+  if(p.n<=12){A['0433']=g(A,'0433')+kredit; A['0431']=g(A,'0431')+kredit;} else A['0420']=g(A,'0420')+kredit;
+  const kam=kredit*p.st, am=(p.vrsta==='i'&&p.rok>0)?iznos/p.rok:0, k=1+p.g;
+  ['1001','1014','1015','1016','1022','0038'].forEach(x=>A[x]=g(A,x)*k);
+  const e0=ebd(D.A), e1=e0*k;
+  A['1020']=g(D.A,'1020')+am; const pr=e1-A['1020'];
+  A['1025']=Math.max(pr,0); A['1026']=Math.max(-pr,0);
+  A['1034']=g(A,'1034')+kam;
+  const delta=(pr-(g(D.A,'1025')-g(D.A,'1026')))-kam;
+  const n=(g(D.A,'1055')-g(D.A,'1056'))+(delta>0?delta*0.85:delta);
+  A['1055']=Math.max(n,0); A['1056']=Math.max(-n,0);
+  return {A,kredit,kam,dokap};
+}
+function needs(A){
+  const ebitda=ebd(A), dug=g(A,'0420')+g(A,'0433'), T=g(A,'0456'), K=g(A,'0401');
+  return {
+    'Ukupan dug / EBITDA':['≤ 6',`EBITDA ≥ <b>${nf(dug/6,0)}</b>`],
+    'Racio pokrića kamata':['> 3',`Poslovni dobitak > <b>${nf(3*g(A,'1034'),0)}</b>`],
+    'Racio kapitala':['> 25%',`Kapital > <b>${nf(0.25*T,0)}</b> (dokapitalizacija ≈ <b>${nf(Math.max(0,(0.25*T-K)/0.75),0)}</b>)`],
+    'Racio ukupne zaduženosti':['< 20%',`Poslovni prihodi > <b>${nf(dug/0.2,0)}</b> ili dug < <b>${nf(0.2*g(A,'1001'),0)}</b>`],
+    'Racio kratkoročne zaduženosti':['< 10%',`Kratkoročni dug < <b>${nf(0.1*g(A,'1001'),0)}</b>`],
+    'Racio likvidnosti':['> 1,25',`Obrtna imovina > <b>${nf(1.25*g(A,'0431'),0)}</b>`],
+    'Racio novčane likvidnosti':['≥ 5%',`Gotovina ≥ <b>${nf(0.05*g(A,'0431'),0)}</b>`],
+    'Neto rezultat (%)':['≥ 1%',`Neto dobitak ≥ <b>${nf(0.01*g(A,'1001'),0)}</b>`],
+    'ROA (Neto rezultat / Ukupna pasiva)':['≥ 2%',`Neto dobitak ≥ <b>${nf(0.02*T,0)}</b>`],
+    'EBITDA (%)':['≥ 0%','EBITDA ≥ <b>0</b>'],
+    'Poslovni dobitak (%)':['≥ 0%','Poslovni dobitak ≥ <b>0</b>'],
+  };
+}
+function rd(x){return x.r+(x.s==null?'':` <small>${nf(x.s,1)}</small>`);}
+const V=id=>document.getElementById(id);
+function run(){
+  const p={iznos:+V('s_iznos').value||0,uc:(+V('s_uc').value||0)/100,vrsta:V('s_vrsta').value,
+    st:(+V('s_st').value||0)/100,rok:+V('s_rok').value||0,n:Math.max(1,+V('s_n').value||1),g:(+V('s_g').value||0)/100,
+    gr:Math.max(0,+V('s_gr').value||0),dst:+V('s_dst').value||0,dlt:+V('s_dlt').value||0,dne:+V('s_dne').value||0,dbk:+V('s_dbk').value||0};
+  V('s_rok').disabled=p.vrsta!=='i';
+  const R0=calc(D.A,D.Ap,D.zap), pf=proforma(p), R1=calc(pf.A,D.Ap,D.zap), N=needs(pf.A);
+  const S0=score(R0,D.A), S1=score(R1,pf.A);
+  const A=D.A, E=ebd(A), P=g(A,'1001'), EBIT=g(A,'1025')-g(A,'1026'), KAM=g(A,'1034'), K=g(A,'0401'), T=g(A,'0456');
+  const eur=x=>x*1000/D.kurs, kr=pf.kredit, isST=p.n<=12;
+  const dug0=p.dst+p.dlt+p.dne, dug=dug0+kr, st0=p.dst+p.dne, stD=st0+(isST?kr:0);
+  const izl=eur(kr+p.dbk), velika=izl>200000;
+  // bankarski limit (list PROCES) sa unetim dugom
+  const prE=eur(P), ebE=eur(E), stE=eur(st0), ltE=eur(p.dlt), raz=[];
+  if(stE>0.4*prE) raz.push('kratkoročni dug > 40% prihoda');
+  if(stE+ltE>0.5*prE) raz.push('ukupan dug > 50% prihoda');
+  if(EBIT/(KAM||0.1)<2) raz.push('EBIT / kamate < 2');
+  if(D.klasa>16) raz.push('bankarska klasa '+D.klasa+' > 16');
+  const red=D.tab.filter(r=>P*1000>=r[0]).pop(), tab=D.klasa<16?red[1]:red[2];
+  let lim=Math.min(0.25*prE,tab,0.2*prE+5*ebE+0.1*stE,300000,0.5*prE-stE-ltE);
+  if(lim>200000) lim=Math.min(lim,6*ebE-stE-ltE);
+  lim=Math.min(lim,300000-eur(p.dbk));
+  const limOK=!raz.length&&lim>=3000&&!D.knock, limR=limOK?lim*D.kurs/1000:0;
+  // kriterijumi
+  const f2=v=>v===Infinity?'∞':nf(v,2), pc=v=>v===Infinity?'∞':nf(v*100,1)+'%';
+  const de=E>0?dug/E:Infinity;
+  // [naziv, vrednost, prag, status, napomena, tip]  tip: ko = eliminacioni (knock-out), od = odstupanje, li = limit ubrzanog procesa
+  const blok=D.capNBS!=null&&D.capNBS<=D.ko_nbs;
+  const tests=[
+    ['Neto rezultat',nf(g(A,'1055')-g(A,'1056'),0),'≥ 0',g(A,'1056')>0?'r':'g','gubitak u poslednjem završnom računu','ko'],
+    ['Gubitak iznad visine kapitala',nf(g(A,'0455'),0),'= 0',g(A,'0455')>0?'r':'g','','ko'],
+    ['Blokade računa (NBS)',D.nbsTxt,'bez aktivne; ≤ 5 dana uzastopno, ≤ 21 dan u 12 mes.',D.nbsTxt==='nije provereno'?null:(blok?'r':'g'),'','ko'],
+    ['Bankarska klasa (PD model)',String(D.klasa),'&lt; 19 (ubrzani ≤ 16)',D.klasa>=19?'r':(D.klasa>16?'y':'g'),'19 i lošija = knock-out','ko'],
+    ['EBITDA',nf(E,0),'&gt; 0',E>0?'g':'r','','od'],
+    ['Finansijski dug / EBITDA',f2(de),'≤ 6',de<=6?'g':(velika?'r':'y'),velika?'izloženost &gt; 200.000 EUR':'izloženost ≤ 200.000 EUR — banka ne primenjuje','od'],
+    ['Ukupan dug / poslovni prihod',pc(dug/P),'≤ 50%',dug/P<=0.5?'g':'r','ostatak duga + linije + novi plasman','od'],
+    ['Kratkoročni dug / poslovni prihod',pc(stD/P),'≤ 40%',stD/P<=0.4?'g':'r',isST?'novi plasman je kratkoročan (≤ 12 meseci)':'novi plasman je dugoročan','od'],
+    ['Racio kapitala',pc(K/T),'&gt; 10%',K/T>0.1?'g':(velika?'r':'y'),'primenjuje se iznad 200.000 EUR','od'],
+    ['Pokriće kamata EBIT / kamate',f2(EBIT/(KAM||0.1)),'≥ 2',EBIT/(KAM||0.1)>=2?'g':'r','iz poslednjeg bilansa','od'],
+    ['Novi plasman u okviru limita ubrzanog procesa',nf(kr,0),'≤ '+nf(limR,0),limOK&&eur(kr)<=lim?'g':'y',limOK?'limit '+nf(lim,0)+' EUR':'ne ispunjava uslove: '+(raz.join('; ')||'limit &lt; 3.000 EUR ili klasa ≥ 19'),'li'],
+  ];
+  const ST={g:'Ispunjeno',y:'Upozorenje',r:'Nije ispunjeno'}, TIP={ko:'eliminacioni',od:'odstupanje',li:'limit'};
+  V('s_test').innerHTML=tests.map(t=>`<tr><td><div class="rname">${t[0]}</div><div class="formula">${TIP[t[5]]}</div></td><td class="num val">${t[1]}</td><td class="thr">${t[2]}</td><td>${t[3]?zone(t[3]).replace(ZT[t[3]],ST[t[3]]):zone(null)}</td><td class="thr">${t[4]}</td></tr>`).join('');
+  const ko=tests.filter(t=>t[5]==='ko'&&t[3]==='r').map(t=>t[0]);
+  const od=tests.filter(t=>t[5]==='od'&&t[3]==='r').map(t=>t[0]);
+  const li=tests.find(t=>t[5]==='li')[3]!=='g';
+  let z, why;
+  if(ko.length){z='r';why='eliminacioni kriterijum: '+ko.join(', ');}
+  else if(od.length>=3){z='r';why=od.length+' odstupanja: '+od.join(', ');}
+  else if(od.length){z='y';why='uz odobrenje odstupanja: '+od.join(', ');}
+  else if(li){z='y';why='iznad limita ubrzanog procesa — redovni proces';}
+  else {z='g';why='svi kriterijumi ispunjeni, u okviru limita';}
+  if(z==='g'&&S1.s!=null&&S1.s<50){z='y';why='Rythmos rating posle plasmana ispod BB';}
+  const VT={g:'Može',y:'Granično',r:'Ne može'};
+  V('k_dug').textContent=nf(dug,0); V('k_dug_s').textContent=`postojeći ${nf(dug0,0)} + novi ${nf(kr,0)}`;
+  V('k_de').innerHTML=`<span class="verd-${de<=6?'g':'r'}">${f2(de)}</span>`;
+  V('k_dp').innerHTML=`<span class="verd-${dug/P<=0.5?'g':'r'}">${pc(dug/P)}</span>`; V('k_dp_s').textContent=`kratkoročni ${pc(stD/P)} · prag 50% / 40%`;
+  V('k_lim').textContent=limOK?nf(lim,0)+' €':'0'; V('k_lim_s').textContent=limOK?`≈ ${nf(limR,0)} hilj. RSD`:'ne ispunjava uslove';
+  V('k_v').innerHTML=`<span class="verd-${z}">${VT[z]}</span>`;
+  V('k_v_s').textContent=why;
+  const rm=p.st/12, rata=pmt(kr,rm,Math.max(1,p.n-p.gr));
+  V('k_info').innerHTML=`Rythmos rating: <b>${S0.r}</b> ${S0.s==null?'':nf(S0.s,1)} → <b>${S1.r}</b> ${S1.s==null?'':nf(S1.s,1)} · Rata (informativno): <b>${nf(rata,0)}</b> hilj. RSD mesečno, ${p.n} mes.${p.gr?`, grejs ${p.gr} mes. (kamata ${nf(kr*rm,0)})`:''}`;
+  V('s_warn').textContent=pf.dokap>0?`Sopstveno učešće premašuje raspoloživu gotovinu — razlika od ${nf(pf.dokap,0)} tretira se kao dokapitalizacija.`:'';
+  // najveći novi plasman
+  const L=[
+    ['Bankarski limit',limR],
+    ['Dug / EBITDA ≤ 6',6*E-dug0],
+    ['Ukupan dug ≤ 50% prihoda',0.5*P-dug0],
+  ];
+  if(isST) L.push(['Kratkoročni dug ≤ 40% prihoda',0.4*P-st0]);
+  if(p.vrsta==='o') L.push(['Potreba za obrtnim kapitalom',D.nof.prostor]);
+  const pos=L.map(x=>Math.max(0,x[1])), mn=Math.min(...pos), bi=pos.indexOf(mn);
+  V('s_lim').style.gridTemplateColumns=`repeat(${L.length},1fr)`;
+  V('s_lim').innerHTML=L.map((x,i)=>`<div class="${i===bi?'bind':''}"><div class="l">${x[0]}</div><div class="v">${nf(Math.max(0,x[1]),0)}</div></div>`).join('');
+  // ciljani pokazatelji
+  let t='';
+  R1.forEach((r,i)=>{ if(!N[r.n]) return;
+    const nd=r.z==='g'?'<span class="ok">✓ ispunjeno</span>':`<span class="need">${N[r.n][1]}</span>`;
+    t+=`<tr><td class="rname">${r.n}</td><td class="num">${fm(R0[i].v,R0[i].f)}</td><td class="num val">${fm(r.v,r.f)}</td><td>${zone(r.z)}</td><td class="thr">${N[r.n][0]}</td><td>${nd}</td></tr>`;});
+  V('s_rows').innerHTML=t;
+}
+document.querySelectorAll('#sim input,#sim select').forEach(el=>el.addEventListener('input',run));
+run();
+})();
+</script>
+
+
+  <div class="card method">
+    <div class="eyebrow">Metodologija · V1 ekspertski model</div>
+    <h2>Kako je ocena nastala</h2>
+    <p>Svaki pokazatelj se svrstava u zonu prema pragovima iz specifikacije racija. Zelena zona vredi 1, žuta 0,5, crvena 0; skor je ponderisani prosek sa IV vrednostima kao ponderima, preveden na skalu 0–100. Pokazatelji bez zona ili bez podataka ne ulaze u skor. U žutoj zoni rizik blokade je oko 1,2–1,4 puta veći od proseka, u crvenoj oko 1,5–3 puta.</p>
+    <p>Eliminacioni kriterijumi — NBS: aktivna blokada ograničava skor na 39; blokada u poslednjih 12 meseci duža od 5 dana uzastopno ili ukupno preko 21 dana na 49; kraća blokada u 12 meseci na 69; samo starije blokade (u 5 godina) na 79. Finansijski: gubitak iznad visine kapitala 39, negativna EBITDA 49, neto gubitak 59. Stečaj ili likvidacija daju status D.</p>
+    <div class="scale"><div class=''>AAA</div><div class=''>AA</div><div class=''>A</div><div class='on'>BBB</div><div class=''>BB</div><div class=''>B</div><div class=''>CCC</div><div class=''>CC</div><div class=''>C</div><div class=''>D</div><div class=''>NR</div></div>
+    <p style="margin-top:1rem;font-size:.78rem;color:var(--ink-3)">Interna klasifikacija — nije zvanični kreditni rejting niti statistički potvrđena verovatnoća neizmirenja obaveza.</p>
+  </div>
+</div></main>
+
+<footer><div class="wrap">
+  <span>Rythmós Score · Od finansijskih podataka do poslovnih odluka.</span>
+  <span>Generisano 08.12.2026. · izvori: APR, NBS</span>
+</div></footer>
+</body></html>
